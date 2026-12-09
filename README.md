@@ -1,24 +1,22 @@
 # Ting-Lin Wu 吳定霖 — personal website
 
-純靜態網站（`index.html` + `style.css`），不需要 build，直接用 GitHub Pages 發佈。
+純靜態網站（`index.html` + `style.css`），不需要 build，由 GitHub Pages 發佈在
+<https://morris0401.github.io/>。
 
-## 發佈到 GitHub Pages
+## 更新網站
 
-1. 在 GitHub 建一個 **public** repo，名稱必須是 `morris0401.github.io`
-   （例如帳號是 `morris0401`，repo 就叫 `morris0401.github.io`）。
-2. 把這個資料夾的檔案推上去（`index.html`、`style.css`、`.nojekyll`、`images/`）：
+GitHub Pages 從 `main` 分支的根目錄發佈。改完檔案後推上 `main`，約一分鐘後網站就會更新：
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial personal website"
-   git branch -M main
-   git remote add origin https://github.com/morris0401/morris0401.github.io.git
-   git push -u origin main
-   ```
+```bash
+git clone https://github.com/morris0401/morris0401.github.io.git
+cd morris0401.github.io
+# 編輯 index.html / style.css ...
+git add .
+git commit -m "Update website"
+git push
+```
 
-3. Repo → **Settings → Pages** → Source 選 *Deploy from a branch*，Branch 選 `main` / `(root)`。
-4. 約一分鐘後網站會出現在 `https://morris0401.github.io/`。
+本機預覽：直接用瀏覽器打開 `index.html` 即可。
 
 ## 之後要加內容
 
